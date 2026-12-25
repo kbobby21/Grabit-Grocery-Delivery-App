@@ -1,5 +1,5 @@
 import React from "react";
-
+import LocationPicker from "../location/LocationPicker";
 import {
   AppBar,
   Box,
@@ -148,19 +148,19 @@ function Header() {
             cursor: "pointer",
           }}
         >
-          <LocationOnRoundedIcon
+          {/* <LocationOnRoundedIcon
             sx={{
               fontSize: 22,
               color: "#FF4FA3",
             }}
-          />
+          /> */}
 
           <Box
             sx={{
               minWidth: 0,
             }}
           >
-            <Typography
+            {/* <Typography
               sx={{
                 fontSize: 10,
                 color: "#8A8A8A",
@@ -169,9 +169,9 @@ function Header() {
               }}
             >
               Deliver to
-            </Typography>
+            </Typography> */}
 
-            <Typography
+            {/* <Typography
               sx={{
                 fontSize: 13,
                 color: "#171717",
@@ -183,7 +183,8 @@ function Header() {
               }}
             >
               Home
-            </Typography>
+            </Typography> */}
+            <LocationPicker />
           </Box>
         </Box>
 

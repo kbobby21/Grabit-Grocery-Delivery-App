@@ -567,7 +567,9 @@ function Home() {
                     ========================================= */}
 
                     <Box
-                      onClick={() => navigate(`/category/${category.id}`)}
+                      onClick={() =>
+                        navigate(`/categories/${category.id}/products`)
+                      }
                       sx={{
                         flexShrink: 0,
 

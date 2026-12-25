@@ -321,10 +321,12 @@ function Login() {
             onChange={handlePhoneChange}
             onKeyDown={handleKeyDown}
             error={Boolean(error)}
-            inputProps={{
-              maxLength: 10,
-              inputMode: "numeric",
-              pattern: "[0-9]*",
+            slotProps={{
+              htmlInput: {
+                maxLength: 10,
+                inputMode: "numeric",
+                pattern: "[0-9]*",
+              },
             }}
             InputProps={{
               startAdornment: (
