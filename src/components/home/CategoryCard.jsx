@@ -11,9 +11,7 @@ function CategoryCard({ category }) {
   const imageUrl = category?.image
     ? category.image.startsWith("http")
       ? category.image
-      : `http://localhost:5000${
-          category.image.startsWith("/") ? category.image : `/${category.image}`
-        }`
+      : `${import.meta.env.VITE_API_URL.replace(/\/api\/?$/, "")}${category.image.startsWith("/") ? "" : "/"}${category.image}`
     : "";
 
   return (
