@@ -307,7 +307,7 @@ const AdminCategoryDetails = () => {
                   src={
                     category.image?.startsWith("http")
                       ? category.image
-                      : `http://localhost:5000${category.image}`
+                      : `${import.meta.env.VITE_API_URL.replace(/\/api\/?$/, "")}${category.image.startsWith("/") ? "" : "/"}${category.image}`
                   }
                   alt={category.name}
                   sx={{

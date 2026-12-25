@@ -111,7 +111,9 @@ const AdminCategories = () => {
       return category.image;
     }
 
-    return `http://localhost:5000${category.image}`;
+    const API_BASE_URL = import.meta.env.VITE_API_URL.replace(/\/api\/?$/, "");
+
+    return `${API_BASE_URL}${category.image.startsWith("/") ? "" : "/"}${category.image}`;
   };
 
   return (
