@@ -417,6 +417,7 @@ const AdminOrderDetails = () => {
               {/* CUSTOMER + ADDRESS */}
               <Grid container spacing={2}>
                 <Grid size={{ xs: 12, md: 6 }}>
+                  ￼￼ ￼￼￼￼￼￼ EXPLORE & DISCOVER{" "}
                   <Card
                     elevation={0}
                     sx={{

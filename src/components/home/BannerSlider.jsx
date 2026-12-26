@@ -9,12 +9,11 @@ function BannerSlider() {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setActiveIndex((prev) => prev++ % banners.length);
-    }, 5000);
+      setActiveIndex((prev) => (prev + 1) % banners.length);
+    }, 4000);
 
     return () => clearInterval(interval);
   }, []);
-
   const handleNext = () => {
     setActiveIndex((prev) => (prev + 1) % banners.length);
   };
