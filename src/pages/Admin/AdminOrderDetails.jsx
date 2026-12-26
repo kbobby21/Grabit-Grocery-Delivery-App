@@ -214,8 +214,9 @@ const AdminOrderDetails = () => {
   return (
     <Box
       sx={{
-        height: "100vh",
-        overflow: "hidden",
+        minHeight: { xs: "100vh", lg: "100vh" },
+        height: { xs: "auto", lg: "100vh" },
+        overflow: { xs: "visible", lg: "hidden" },
         backgroundColor: "#F7F8FA",
         display: "flex",
         flexDirection: "column",
@@ -382,20 +383,28 @@ const AdminOrderDetails = () => {
       <Box
         sx={{
           flex: 1,
-          minHeight: 0,
-          overflow: "hidden",
+          minHeight: { xs: "auto", lg: 0 },
+          overflow: { xs: "visible", lg: "hidden" },
           px: { xs: 2, md: 3, lg: 4 },
           py: 2,
         }}
       >
-        <Grid container spacing={2} sx={{ height: "100%", minHeight: 0 }}>
+        <Grid
+          container
+          spacing={2}
+          sx={{
+            height: { xs: "auto", lg: "100%" },
+            minHeight: 0,
+            alignItems: "flex-start",
+          }}
+        >
           {/* LEFT 65% */}
           <Grid
             size={{ xs: 12, lg: 8 }}
             sx={{
-              height: "100%",
+              height: { xs: "auto", lg: "100%" },
               minHeight: 0,
-              overflowY: "auto",
+              overflowY: { xs: "visible", lg: "auto" },
               pr: { lg: 0.5 },
               "&::-webkit-scrollbar": { width: 5 },
               "&::-webkit-scrollbar-thumb": {
